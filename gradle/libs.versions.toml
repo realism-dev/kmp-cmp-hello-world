@@ -1,0 +1,11 @@
+[versions]
+kotlin = "2.5.0"
+agp = "9.4.1"
+compose = "1.13.0"
+
+[plugins]
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version = "2.5.0" }
+kotlinPluginCompose = { id = "org.jetbrains.kotlin.plugin.compose", version = "2.5.0" }
+androidKmpLibrary = { id = "com.android.kotlin.multiplatform.library", version = "9.4.1" }
+androidApplication = { id = "com.android.application", version = "9.4.1" }
+compose = { id = "org.jetbrains.compose", version = "1.13.0" }
